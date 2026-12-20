@@ -1,5 +1,5 @@
 class Calculator
   def add(*arg)
-    arg.reduce { |sum, ele| sum + ele }
+    arg.sum
   end
 end
